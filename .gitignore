@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+approval_queue.json
+.venv/
+dist/
+*.egg-info/

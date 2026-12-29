@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meta-ads-agents"
+version = "0.1.0"
+description = "10 Meta Ads agents for one-person performance marketers — automate everything, with human approvals."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohd Danish" }]
+dependencies = []
+
+[project.scripts]
+meta-ads-agents = "meta_agents.cli:main"
+
+[tool.setuptools]
+packages = ["meta_agents"]
