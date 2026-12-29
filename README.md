@@ -1,6 +1,25 @@
 # Meta Ads Agents
 
-**Become a full-stack performance marketer. Automate Meta Ads — with human approvals.**
+**10 agents to run Meta Ads without a big team.**
+
+For solo performance marketers and small teams handling serious budgets. The agents check spend, creatives, placements, lead quality and landing pages, then recommend what to change. You approve before anything goes live.
+
+**Try it in 2 minutes, no account or keys needed:** run the demo on sample data below and read the findings.
+
+By [Mohd Danish](https://ansaridanish.com), Head of Performance Marketing. Free and open source, MIT licence.
+
+## What the demo shows
+
+```text
+$ python -m meta_agents demo
+Flagged: budget pacing 130%, a disapproved ad, CPM 1.8x,
+a fatigued winner (frequency 4.2), Audience Network spend
+with zero leads, counselling completion only 30%.
+11 recommendations queued for your approval. No ad account touched.
+```
+
+
+**Become a full-stack performance marketer. You approve before anything goes live.**
 
 10 agents that do the research, monitoring, drafting and recommending a
 large-budget Meta account needs, built for a one-person marketing team.
